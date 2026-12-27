@@ -1,4 +1,8 @@
-const API_URL = "http://localhost:8000/api";
+// Change from: const API_URL = "http://localhost:8000/api";
+// To this:
+const API_URL = "/api";
+
+//const API_URL = "http://localhost:8000/api";
 
 // Load tasks when page opens
 async function fetchTasks() {
